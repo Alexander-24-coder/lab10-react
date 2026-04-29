@@ -1,0 +1,37 @@
+[
+  {
+    "id": "retete-simple",
+    "titlu": "Rețete simple",
+    "sectiune": "bucatarie",
+    "tags": ["food", "recipes", "beginner"],
+    "continut": "Omletă clasică: Ingrediente: 2 ouă, sare, piper, puțin ulei. Pași: 1) Bate ouăle. 2) Încinge tigaia. 3) Toarnă ouăle. 4) Servește cald."
+  },
+  {
+    "id": "deserturi",
+    "titlu": "Deserturi",
+    "sectiune": "bucatarie",
+    "tags": ["food", "sweet", "dessert"],
+    "continut": "Clătite cu gem: Ingrediente: 2 ouă, 250 ml lapte, 150 g făină. Pași: 1) Amestecă. 2) Coace. 3) Servește cu gem."
+  },
+  {
+    "id": "supe",
+    "titlu": "Supe",
+    "sectiune": "bucatarie",
+    "tags": ["food", "soup", "healthy"],
+    "continut": "Supă de legume: Ingrediente: morcovi, cartofi, ceapă. Pași: 1) Taie legumele. 2) Fierbe 30 min. 3) Adaugă verdeață."
+  },
+  {
+    "id": "grill",
+    "titlu": "Grill",
+    "sectiune": "bucatarie",
+    "tags": ["food", "meat", "grill"],
+    "continut": "Piept de pui la grill: Ingrediente: piept de pui, ulei, usturoi. Pași: 1) Marinează. 2) Gătește pe grill. 3) Servește cu salată."
+  },
+  {
+    "id": "vegan",
+    "titlu": "Mâncare vegană",
+    "sectiune": "bucatarie",
+    "tags": ["food", "vegan", "healthy"],
+    "continut": "Tocăniță de legume: Ingrediente: dovlecei, vinete, ardei. Pași: 1) Taie legumele. 2) Călește. 3) Fierbe 20 min."
+  }
+]
